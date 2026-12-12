@@ -50,7 +50,7 @@ jobs:
           node-version: '22'
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
       # Generates types + axios SDK from the spec, compiles, then type-checks
       # smoke/ against the generated output — fails if generation is empty/broken.
